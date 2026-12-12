@@ -5,15 +5,13 @@ type: software
 version: 1.0.0
 date-released: 2026-12-12
 license: MIT
+doi: 10.5281/zenodo.25115692
 repository-code: "https://github.com/mageshkumarns19-rgb/DiodeSentinel"
 authors:
-  - family-names: "[Family name]"
-    given-names: "[Given name]"
-    affiliation: "[Institution]"
-  - family-names: "[Family name]"
-    given-names: "[Given name]"
-    affiliation: "[Institution]"
-keywords:
+  - family-names: "[N]"
+    given-names: "Mageshkumar]"
+    affiliation: "[SRM Institute of Science and Technology]"
+ keywords:
   - data diode
   - unidirectional network
   - passive intrusion detection
