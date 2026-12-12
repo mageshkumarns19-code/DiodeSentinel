@@ -6,7 +6,7 @@ This repository holds the code, configuration and result files behind the paper
 *"DiodeSentinel: Passive multi-view threat detection for unidirectional (data-diode) networks under one-way loss"*
 (submitted to the *Journal of Network and Computer Applications*). Raw datasets and trained model files are **not** included; the notebooks rebuild them from the public datasets.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- replace after the Zenodo release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.25115692) 
 
 ## What the model does
 
