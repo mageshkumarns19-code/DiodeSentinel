@@ -1,0 +1,7 @@
+,macro_f1,macro_f1,false_alarm_rate,false_alarm_rate,attack_detection_rate,attack_detection_rate
+,mean,std,mean,std,mean,std
+model,,,,,,
+char_cnn,0.9912,0.0038,0.0069,0.0042,0.9891,0.0035
+lightgbm,0.9957,0.0012,0.0041,0.0019,0.9982,0.0014
+random_forest,0.9952,0.0018,0.0022,0.0013,0.9932,0.0036
+xgboost,0.9964,0.0015,0.0024,0.0013,0.9964,0.0029

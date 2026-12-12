@@ -1,0 +1,43 @@
+model,mode,p,macro_f1,false_alarm_rate,recall_benign,recall_ddos,recall_c2_beacon,recall_dga_tunnel,recall_recon
+hybrid (loss-augmented),both,0.0,0.9925,0.0016,0.9984,0.9608,0.9974,0.9941,0.9969
+hybrid (loss-augmented),both,0.01,0.9924,0.0016,0.9984,0.9606,0.9974,0.9941,0.9969
+hybrid (loss-augmented),both,0.02,0.9924,0.0016,0.9984,0.9606,0.9975,0.9941,0.9969
+hybrid (loss-augmented),both,0.05,0.9922,0.0017,0.9983,0.9592,0.9974,0.9941,0.9969
+hybrid (loss-augmented),both,0.1,0.9916,0.0019,0.9981,0.9556,0.9974,0.9941,0.997
+hybrid (loss-augmented),both,0.15,0.9915,0.0021,0.9979,0.9551,0.9976,0.9941,0.9969
+hybrid (loss-augmented),both,0.2,0.9911,0.0026,0.9974,0.9552,0.9975,0.9941,0.9968
+hybrid (loss-augmented),packets,0.0,0.9925,0.0016,0.9984,0.9608,0.9974,0.9941,0.9969
+hybrid (loss-augmented),packets,0.01,0.9924,0.0016,0.9984,0.9607,0.9974,0.9941,0.9969
+hybrid (loss-augmented),packets,0.02,0.9924,0.0016,0.9984,0.9606,0.9975,0.9941,0.9969
+hybrid (loss-augmented),packets,0.05,0.9924,0.0017,0.9983,0.9603,0.9975,0.9941,0.9969
+hybrid (loss-augmented),packets,0.1,0.9922,0.0018,0.9982,0.9599,0.9977,0.9941,0.9969
+hybrid (loss-augmented),packets,0.15,0.9922,0.0019,0.9981,0.9598,0.9978,0.9941,0.9969
+hybrid (loss-augmented),packets,0.2,0.992,0.002,0.998,0.9597,0.9979,0.9941,0.9968
+hybrid (loss-augmented),records,0.0,0.9925,0.0016,0.9984,0.9608,0.9974,0.9941,0.9969
+hybrid (loss-augmented),records,0.01,0.9924,0.0016,0.9984,0.9607,0.9974,0.9941,0.9969
+hybrid (loss-augmented),records,0.02,0.9925,0.0016,0.9984,0.9608,0.9974,0.9941,0.9969
+hybrid (loss-augmented),records,0.05,0.9923,0.0016,0.9984,0.9597,0.9973,0.9941,0.9969
+hybrid (loss-augmented),records,0.1,0.9919,0.0017,0.9983,0.9566,0.9971,0.9941,0.997
+hybrid (loss-augmented),records,0.15,0.9918,0.0017,0.9983,0.9566,0.9971,0.9941,0.9969
+hybrid (loss-augmented),records,0.2,0.9918,0.0019,0.9981,0.957,0.9971,0.9941,0.9969
+hybrid (no augmentation),both,0.0,0.995,0.0014,0.9986,0.979,0.9973,0.9938,0.9987
+hybrid (no augmentation),both,0.01,0.9949,0.0015,0.9985,0.9785,0.9974,0.9938,0.9987
+hybrid (no augmentation),both,0.02,0.9948,0.0016,0.9984,0.9779,0.9974,0.9938,0.9987
+hybrid (no augmentation),both,0.05,0.9945,0.0018,0.9982,0.9764,0.9974,0.9938,0.9987
+hybrid (no augmentation),both,0.1,0.9936,0.0024,0.9976,0.9738,0.9972,0.9938,0.9985
+hybrid (no augmentation),both,0.15,0.9926,0.0033,0.9967,0.9716,0.9968,0.9938,0.9984
+hybrid (no augmentation),both,0.2,0.9915,0.0045,0.9955,0.9702,0.9965,0.9938,0.9977
+hybrid (no augmentation),packets,0.0,0.995,0.0014,0.9986,0.979,0.9973,0.9938,0.9987
+hybrid (no augmentation),packets,0.01,0.9949,0.0015,0.9985,0.9785,0.9973,0.9938,0.9987
+hybrid (no augmentation),packets,0.02,0.9948,0.0015,0.9985,0.978,0.9972,0.9938,0.9987
+hybrid (no augmentation),packets,0.05,0.9946,0.0017,0.9983,0.9767,0.9974,0.9938,0.9987
+hybrid (no augmentation),packets,0.1,0.994,0.0021,0.9979,0.975,0.9974,0.9938,0.9987
+hybrid (no augmentation),packets,0.15,0.9935,0.0025,0.9975,0.9732,0.9972,0.9938,0.9986
+hybrid (no augmentation),packets,0.2,0.9928,0.0032,0.9968,0.9715,0.9971,0.9938,0.9985
+hybrid (no augmentation),records,0.0,0.995,0.0014,0.9986,0.979,0.9973,0.9938,0.9987
+hybrid (no augmentation),records,0.01,0.995,0.0014,0.9986,0.979,0.9974,0.9938,0.9987
+hybrid (no augmentation),records,0.02,0.995,0.0014,0.9986,0.9791,0.9976,0.9938,0.9987
+hybrid (no augmentation),records,0.05,0.995,0.0015,0.9985,0.979,0.9976,0.9938,0.9987
+hybrid (no augmentation),records,0.1,0.9949,0.0015,0.9985,0.9785,0.9972,0.9938,0.9987
+hybrid (no augmentation),records,0.15,0.9947,0.0016,0.9984,0.9777,0.9971,0.9938,0.9986
+hybrid (no augmentation),records,0.2,0.9945,0.0018,0.9982,0.9776,0.997,0.9938,0.9985

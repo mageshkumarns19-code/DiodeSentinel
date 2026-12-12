@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Throughput and latency on 1 M held-out flows (4 CPU threads).}
+\label{tab:throughput}
+\begin{tabular}{rrrrrrrrr}
+\toprule
+Compression k & Flows / window & Offered (flows/s) & Sustained (flows/s) & Model only (flows/s) & Feature share (\%) & p50 (ms) & p99 (ms) & Real-time windows (\%) \\
+\midrule
+1 & 1548 & 155 & 9000 & 87564 & 89.700000 & 178 & 251 & 100 \\
+10 & 11628 & 1163 & 15133 & 115873 & 86.900000 & 984 & 1437 & 100 \\
+100 & 40000 & 4000 & 19418 & 120758 & 83.900000 & 2060 & 4604 & 100 \\
+1000 & 111111 & 11111 & 23037 & 127465 & 81.900000 & 3501 & 9566 & 100 \\
+\bottomrule
+\end{tabular}
+\end{table}

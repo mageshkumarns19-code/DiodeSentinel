@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Wilcoxon signed-rank tests on the 15 paired CV folds (5 forward-chaining folds × 3 seeds), Holm-adjusted. Flow models only; the fusion head was not cross-validated.}
+\label{tab:wilcoxon}
+\begin{tabular}{lllllll}
+\toprule
+Comparison & Mean macro-F1 (A) & Mean macro-F1 (B) & Folds won A/B & Wilcoxon W & p (Holm) & Significant (α = 0.05) \\
+\midrule
+LightGBM (flow branch) vs Random Forest & 0.9957 & 0.9952 & 9/6 & 47 & 0.6056 & no \\
+LightGBM (flow branch) vs XGBoost & 0.9957 & 0.9964 & 5/10 & 41 & 0.6056 & no \\
+Random Forest vs XGBoost & 0.9952 & 0.9964 & 1/14 & 4 & 0.0013 & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

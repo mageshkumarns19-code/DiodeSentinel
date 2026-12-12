@@ -1,0 +1,78 @@
+{
+  "cpu_threads": 4,
+  "window_s": 10.0,
+  "rows_replayed": 1000000,
+  "max_rate_keeping_up_flows_per_s": 11111.111,
+  "peak_sustained_flows_per_s": 23037.346,
+  "table": [
+    {
+      "compression_k": 1,
+      "windows": 646,
+      "flows": 1000000,
+      "flows_per_window": 1547.988,
+      "offered_rate_flows_per_s": 154.799,
+      "sustained_flows_per_s": 8999.546,
+      "feature_share": 0.897,
+      "model_only_flows_per_s": 87563.635,
+      "latency_ms_p50": 177.635,
+      "latency_ms_p95": 226.866,
+      "latency_ms_p99": 250.848,
+      "real_time_ok": 1.0
+    },
+    {
+      "compression_k": 10,
+      "windows": 86,
+      "flows": 1000000,
+      "flows_per_window": 11627.907,
+      "offered_rate_flows_per_s": 1162.791,
+      "sustained_flows_per_s": 15133.201,
+      "feature_share": 0.869,
+      "model_only_flows_per_s": 115873.22,
+      "latency_ms_p50": 984.276,
+      "latency_ms_p95": 1214.211,
+      "latency_ms_p99": 1436.559,
+      "real_time_ok": 1.0
+    },
+    {
+      "compression_k": 100,
+      "windows": 25,
+      "flows": 1000000,
+      "flows_per_window": 40000.0,
+      "offered_rate_flows_per_s": 4000.0,
+      "sustained_flows_per_s": 19417.846,
+      "feature_share": 0.839,
+      "model_only_flows_per_s": 120758.184,
+      "latency_ms_p50": 2059.764,
+      "latency_ms_p95": 4139.453,
+      "latency_ms_p99": 4604.253,
+      "real_time_ok": 1.0
+    },
+    {
+      "compression_k": 1000,
+      "windows": 9,
+      "flows": 1000000,
+      "flows_per_window": 111111.111,
+      "offered_rate_flows_per_s": 11111.111,
+      "sustained_flows_per_s": 23037.346,
+      "feature_share": 0.819,
+      "model_only_flows_per_s": 127464.968,
+      "latency_ms_p50": 3500.789,
+      "latency_ms_p95": 9321.427,
+      "latency_ms_p99": 9565.851,
+      "real_time_ok": 1.0
+    }
+  ],
+  "env": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.4.1",
+    "torch": "2.11.0+cpu",
+    "pyarrow": "23.0.1",
+    "cuda": false,
+    "gpu": null
+  }
+}

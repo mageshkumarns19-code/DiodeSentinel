@@ -1,0 +1,37 @@
+Group,Feature,Description
+Per-flow,log_duration,log(1+duration)
+Per-flow,log_pkts_total,"log packets, both directions"
+Per-flow,log_bytes_total,"log bytes, both directions"
+Per-flow,log_pkts_out,"log packets, forward"
+Per-flow,log_pkts_in,"log packets, backward"
+Per-flow,log_bytes_out,"log bytes, forward"
+Per-flow,log_bytes_in,"log bytes, backward"
+Per-flow,bpp_out,"mean bytes per packet, forward"
+Per-flow,bpp_in,"mean bytes per packet, backward"
+Per-flow,bpp_total,"mean bytes per packet, total"
+Per-flow,log_out_in_ratio,log ratio forward/backward bytes
+Per-flow,frac_out,share of bytes sent forward
+Per-flow,log_rate_bps,log throughput (bytes/s)
+Per-flow,syn_only,SYN without payload (half-open)
+Protocol/port,proto_tcp,one-hot TCP
+Protocol/port,proto_udp,one-hot UDP
+Protocol/port,proto_icmp,one-hot ICMP
+Protocol/port,dport_wellknown,dst port < 1024
+Protocol/port,dport_registered,dst port 1024–49151
+Protocol/port,dport_ephemeral,dst port ≥ 49152
+Protocol/port,dport_reflection,"amplification-prone port (DNS, NTP, SSDP, …)"
+"Window, per destination",w_dst_flows,flows to dst in 10 s window
+"Window, per destination",w_dst_uniq_src,distinct sources to dst
+"Window, per destination",w_dst_src_entropy,Shannon entropy of sources
+"Window, per destination",w_dst_src_entropy_norm,entropy / log(#sources)
+"Window, per destination",w_dst_uniq_src_ratio,distinct sources / flows
+"Window, per destination",w_dst_syn_frac,fraction of SYN-only flows
+"Window, per source",w_src_flows,flows from src in 10 s window
+"Window, per source",w_src_uniq_dst,fan-out: distinct destinations
+"Window, per source",w_src_uniq_dport,distinct destination ports
+"Window, per source",w_src_log_bytes_out,log bytes sent by src
+"Window, per source",w_src_out_in_ratio,src send/receive byte ratio
+"Beaconing, per src–dst pair",b_n_prev,earlier flows of the same pair
+"Beaconing, per src–dst pair",b_iat_med,median inter-arrival time
+"Beaconing, per src–dst pair",b_iat_cv,IAT coefficient of variation (periodicity)
+"Beaconing, per src–dst pair",b_bytes_cv,bytes coefficient of variation

@@ -1,0 +1,9 @@
+,macro_f1,false_alarm_rate,attack_detection_rate,F1 benign,F1 ddos,F1 c2_beacon,F1 dga_tunnel,F1 recon
+full hybrid,0.9925,0.0016,0.9863,0.9963,0.9792,0.9945,0.9938,0.9984
+without flow view,0.3667,0.0003,0.0949,0.8397,0.0,0.0,0.9938,0.0
+without seq view,0.9925,0.0016,0.9863,0.9963,0.9792,0.9945,0.9938,0.9984
+without dns view,0.7898,0.0013,0.8914,0.977,0.9792,0.9945,0.0,0.9984
+flow view only (rows that have it),0.9921,0.0014,0.9855,0.9964,0.9792,0.9945,,0.9984
+dns view only (rows that have it),0.9944,0.0052,0.9941,0.9951,,,0.9938,
+no loss augmentation (clean test),0.995,0.0014,0.9918,0.9976,0.9894,0.9949,0.9939,0.9994
+no window features (inference),0.9654,0.0347,0.9736,0.9768,0.9672,0.894,0.9938,0.9953

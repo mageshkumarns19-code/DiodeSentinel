@@ -1,0 +1,6 @@
+,macro_f1,mcc_multiclass,mcc_attack_vs_benign,false_alarm_rate,attack_detection_rate
+Random Forest,0.67067,0.77825,0.77794,0.0001,0.6217
+XGBoost,0.92794,0.98267,0.9826,0.0009,0.98126
+MLP,0.63808,0.65593,0.64239,0.07131,0.96177
+LightGBM branch only,0.85534,0.95422,0.95394,0.00295,0.95893
+Hybrid (fusion),0.86272,0.95661,0.95636,0.00261,0.95844

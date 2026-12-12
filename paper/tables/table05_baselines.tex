@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Baselines vs hybrid on flow rows: time-series CV, CIC-IDS2017 test, and unseen CIC-IDS2018.}
+\label{tab:baselines}
+\begin{tabular}{llllllll}
+\toprule
+Model & CV macro-F1 & Test macro-F1 & Test FAR (\%) & Test DR (\%) & Held-out macro-F1 & Held-out FAR (\%) & Held-out DR (\%) \\
+\midrule
+Random Forest & 0.9952 $\pm$ 0.0018 & 0.9982 & 0.07 & 99.68 & 0.6707 & 0.01 & 62.17 \\
+XGBoost & 0.9964 $\pm$ 0.0015 & 0.9981 & 0.14 & 99.85 & 0.9279 & 0.09 & 98.13 \\
+MLP & — & 0.9967 & 0.27 & 99.78 & 0.6381 & 7.13 & 96.18 \\
+LightGBM branch only & 0.9957 $\pm$ 0.0012 & 0.9921 & 0.14 & 98.55 & 0.8553 & 0.30 & 95.89 \\
+Hybrid (fusion) & — & 0.9921 & 0.14 & 98.55 & 0.8627 & 0.26 & 95.84 \\
+\bottomrule
+\end{tabular}
+\end{table}

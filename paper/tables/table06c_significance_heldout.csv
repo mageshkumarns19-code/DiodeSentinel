@@ -1,0 +1,5 @@
+Comparison,Δ macro-F1 [95 % CI],MCC hybrid / other,Only hybrid correct,Only other correct,McNemar χ²,p (Holm),Better
+Hybrid vs Random Forest,"+0.1921 [+0.1903, +0.1940]",0.957 / 0.778,"121,409","15,809","81,266",< 1e-300,hybrid
+Hybrid vs XGBoost,"-0.0652 [-0.0669, -0.0635]",0.957 / 0.983,"5,965","23,444","10,387",< 1e-300,other
+Hybrid vs MLP,"+0.2246 [+0.2231, +0.2263]",0.957 / 0.656,"399,829","24,787","331,254",< 1e-300,hybrid
+Hybrid vs LightGBM branch only,"+0.0074 [+0.0070, +0.0077]",0.957 / 0.954,"1,866",172,"1,406",< 1e-300,hybrid

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Hybrid model on the CIC-IDS2017 + CTU-13 + DNS test split (mean ± sd over 3 seeds).}
+\label{tab:perclass}
+\begin{tabular}{lllll}
+\toprule
+Class / metric & Precision & Recall & F1 & Support \\
+\midrule
+Benign & 0.9938 $\pm$ 0.0004 & 0.9984 $\pm$ 0.0001 & 0.9961 $\pm$ 0.0002 & 299,965 \\
+DDoS & 0.9984 $\pm$ 0.0000 & 0.9573 $\pm$ 0.0030 & 0.9774 $\pm$ 0.0016 & 38,459 \\
+C2 beacon & 0.9920 $\pm$ 0.0003 & 0.9973 $\pm$ 0.0003 & 0.9946 $\pm$ 0.0001 & 47,323 \\
+DGA / tunnel & 0.9914 $\pm$ 0.0031 & 0.9944 $\pm$ 0.0003 & 0.9929 $\pm$ 0.0014 & 12,068 \\
+Recon & 1.0000 $\pm$ 0.0000 & 0.9970 $\pm$ 0.0002 & 0.9985 $\pm$ 0.0001 & 28,551 \\
+Macro-F1 &  &  & 0.9919 $\pm$ 0.0005 & 426,366 \\
+Weighted-F1 &  &  & 0.9943 $\pm$ 0.0003 &  \\
+False-alarm rate &  &  & 0.0016 $\pm$ 0.0001 &  \\
+Attack detection rate &  &  & 0.9853 $\pm$ 0.0007 &  \\
+ECE (15 bins) &  &  & 0.0043 $\pm$ 0.0003 &  \\
+\bottomrule
+\end{tabular}
+\end{table}

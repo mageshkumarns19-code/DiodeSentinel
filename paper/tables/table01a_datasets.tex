@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Datasets, views and roles.}
+\label{tab:datasets}
+\begin{tabular}{lllll}
+\toprule
+Dataset & Record type & View & Classes contributed & Role \\
+\midrule
+CIC-IDS2017 (improved, Engelen et al.) & Flow records & Flow & benign, ddos, recon, c2\_beacon (botnet) & Train / validation / test \\
+CTU-13 (bidirectional NetFlow) & Flow records & Flow & benign, c2\_beacon, ddos (scen. 4, 10, 11) & Train / validation / test \\
+CIC-Bell-DNS-EXF-2021 & DNS queries & DNS & benign, dga\_tunnel (exfiltration) & Train / validation / test \\
+DGA domain list & Domain names & DNS & dga\_tunnel & Train / validation / test \\
+CSE-CIC-IDS2018 (improved) & Flow records & Flow & benign, ddos, recon, c2\_beacon & Held-out generalisation only \\
+\bottomrule
+\end{tabular}
+\end{table}

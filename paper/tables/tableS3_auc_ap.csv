@@ -1,0 +1,17 @@
+Scope,Class / model,ROC-AUC,AP
+"test, hybrid, one-vs-rest",Benign,0.99918 ± 0.00014,0.99966 ± 0.00006
+"test, hybrid, one-vs-rest",DDoS,0.99988 ± 0.00008,0.99903 ± 0.00057
+"test, hybrid, one-vs-rest",C2 beacon,0.99990 ± 0.00000,0.99968 ± 0.00001
+"test, hybrid, one-vs-rest",DGA / tunnel,0.99999 ± 0.00000,0.99952 ± 0.00005
+"test, hybrid, one-vs-rest",Recon,0.99845 ± 0.00009,0.99809 ± 0.00007
+"test, hybrid, one-vs-rest",macro average,0.99948 ± 0.00006,—
+"test flow rows, attack vs benign",Random Forest,0.99996,0.99990
+"test flow rows, attack vs benign",XGBoost,0.99997,0.99993
+"test flow rows, attack vs benign",MLP,0.99996,0.99991
+"test flow rows, attack vs benign",LightGBM branch only,0.99996,0.99990
+"test flow rows, attack vs benign",Hybrid (fusion),0.99977,0.99942
+"held-out CIC-IDS2018, attack vs benign",Random Forest,0.99953,0.99518
+"held-out CIC-IDS2018, attack vs benign",XGBoost,0.99956,0.99593
+"held-out CIC-IDS2018, attack vs benign",MLP,0.98381,0.84722
+"held-out CIC-IDS2018, attack vs benign",LightGBM branch only,0.99943,0.99162
+"held-out CIC-IDS2018, attack vs benign",Hybrid (fusion),0.99954,0.99479

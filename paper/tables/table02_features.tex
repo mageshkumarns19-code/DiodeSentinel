@@ -1,0 +1,48 @@
+\begin{table}[t]
+\centering
+\small
+\caption{The 36 passive flow features (computed from one-way observable fields only).}
+\label{tab:features}
+\begin{tabular}{lll}
+\toprule
+Group & Feature & Description \\
+\midrule
+Per-flow & log\_duration & log(1+duration) \\
+Per-flow & log\_pkts\_total & log packets, both directions \\
+Per-flow & log\_bytes\_total & log bytes, both directions \\
+Per-flow & log\_pkts\_out & log packets, forward \\
+Per-flow & log\_pkts\_in & log packets, backward \\
+Per-flow & log\_bytes\_out & log bytes, forward \\
+Per-flow & log\_bytes\_in & log bytes, backward \\
+Per-flow & bpp\_out & mean bytes per packet, forward \\
+Per-flow & bpp\_in & mean bytes per packet, backward \\
+Per-flow & bpp\_total & mean bytes per packet, total \\
+Per-flow & log\_out\_in\_ratio & log ratio forward/backward bytes \\
+Per-flow & frac\_out & share of bytes sent forward \\
+Per-flow & log\_rate\_bps & log throughput (bytes/s) \\
+Per-flow & syn\_only & SYN without payload (half-open) \\
+Protocol/port & proto\_tcp & one-hot TCP \\
+Protocol/port & proto\_udp & one-hot UDP \\
+Protocol/port & proto\_icmp & one-hot ICMP \\
+Protocol/port & dport\_wellknown & dst port < 1024 \\
+Protocol/port & dport\_registered & dst port 1024–49151 \\
+Protocol/port & dport\_ephemeral & dst port ≥ 49152 \\
+Protocol/port & dport\_reflection & amplification-prone port (DNS, NTP, SSDP, …) \\
+Window, per destination & w\_dst\_flows & flows to dst in 10 s window \\
+Window, per destination & w\_dst\_uniq\_src & distinct sources to dst \\
+Window, per destination & w\_dst\_src\_entropy & Shannon entropy of sources \\
+Window, per destination & w\_dst\_src\_entropy\_norm & entropy / log(\#sources) \\
+Window, per destination & w\_dst\_uniq\_src\_ratio & distinct sources / flows \\
+Window, per destination & w\_dst\_syn\_frac & fraction of SYN-only flows \\
+Window, per source & w\_src\_flows & flows from src in 10 s window \\
+Window, per source & w\_src\_uniq\_dst & fan-out: distinct destinations \\
+Window, per source & w\_src\_uniq\_dport & distinct destination ports \\
+Window, per source & w\_src\_log\_bytes\_out & log bytes sent by src \\
+Window, per source & w\_src\_out\_in\_ratio & src send/receive byte ratio \\
+Beaconing, per src–dst pair & b\_n\_prev & earlier flows of the same pair \\
+Beaconing, per src–dst pair & b\_iat\_med & median inter-arrival time \\
+Beaconing, per src–dst pair & b\_iat\_cv & IAT coefficient of variation (periodicity) \\
+Beaconing, per src–dst pair & b\_bytes\_cv & bytes coefficient of variation \\
+\bottomrule
+\end{tabular}
+\end{table}

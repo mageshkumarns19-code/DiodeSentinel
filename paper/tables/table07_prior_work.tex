@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Reported results of prior work. Setups differ (dataset version, label mapping, class set, split protocol and metric), so the numbers are context, not a head-to-head ranking.}
+\label{tab:prior}
+\begin{tabular}{lllll}
+\toprule
+Study & Dataset(s) & Method & Evaluation split & Reported result \\
+\midrule
+Sharafaldin et al. (2018), ICISSP, doi:10.5220/0006639801080116 & CIC-IDS2017 (original release) & RF; ID3 & Not time-ordered & Weighted F1 0.97 (RF), 0.98 (ID3) \\
+Engelen et al. (2021), IEEE S\&P Workshops, doi:10.1109/SPW53761.2021.00009 & CIC-IDS2017, original vs corrected & RF & Random 75/25 & Accuracy and weighted F1 0.99 on both; Bot F1 0.60 → 0.99 after the label fixes \\
+Karatas et al. (2020), IEEE Access 8:32150–32162, doi:10.1109/ACCESS.2020.2973219 & CSE-CIC-IDS2018 & AdaBoost (+SMOTE) & 5-fold CV, not time-ordered & Accuracy 99.69 \% \\
+Djenna et al. (2023), Sensors 23(14):6302, doi:10.3390/s23146302 & CTU-13 & CNN-LSTM (+SMOTE) & Stratified random 80/20 & Accuracy 98.74 \%, FPR 0.04 \% \\
+Cantone et al. (2024), IEEE Access 12:144489–144508, doi:10.1109/ACCESS.2024.3472907 & CIC-IDS2017, CSE-CIC-IDS2018, LycoS-IDS2017, LycoS-Unicas-IDS2018 & LDA, DT, RF, XGBoost & Within-dataset and cross-dataset & Mean MCC 94.63 \% within a dataset vs 29.35 \% across datasets (31.27 \% when trained on CIC-IDS2017) \\
+This work (DiodeSentinel) & CIC-IDS2017 (corrected) + CTU-13 + CIC-Bell-DNS-EXF-2021 + DGA list; CSE-CIC-IDS2018 held out & LightGBM + char-CNN + fusion, passive one-way & Per-class temporal 70/15/15, 60 s embargo; forward-chaining CV; unseen dataset & Test macro-F1 0.9919 $\pm$ 0.0005, FAR 0.16 \%; held-out CSE-CIC-IDS2018 macro-F1 0.861 $\pm$ 0.006, MCC 0.957 $\pm$ 0.002, attack-vs-benign ROC-AUC 0.9995 \\
+\bottomrule
+\end{tabular}
+\end{table}

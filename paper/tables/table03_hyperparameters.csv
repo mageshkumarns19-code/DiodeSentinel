@@ -1,0 +1,13 @@
+Component,Choice,Setting
+Flow branch,LightGBM,"num_leaves 127, learning rate 0.1, early stop on validation macro-F1 (100 rounds), class weights"
+DNS branch,Character CNN,"embedding 32, 64 filters, dropout 0.4"
+Sequence branch,Transformer encoder,"d_model 64, 4 heads, 2 layers, FF 128, dropout 0.1 (inactive: no SPLT)"
+Fusion,MLP,"hidden 64, dropout 0.2, view dropout 0.2, inputs = branch probabilities + presence flags"
+Optimiser (neural),AdamW,"lr 0.001, weight decay 0.01, cosine schedule, batch 256, AMP"
+Stopping,Early stopping,"max 50 epochs, patience 5 on validation macro-F1"
+Class imbalance,Weighted cross-entropy,"inverse-frequency weights, capped at 50"
+Loss augmentation,Random drop,"packet and record drop p ~ U(0.01, 0.2) during training"
+Calibration,Temperature scaling,"T fitted on Valid B (T = 0.81, 0.74, 0.84 for seeds 42–44)"
+Tuning grid,Valid A,"LightGBM leaves {31, 127} × lr {0.05, 0.1}; CNN dropout {0.2, 0.4} × filters {64, 128}"
+Evaluation,Protocol,"seeds 42, 43, 44; 5-fold forward-chaining CV; temporal 70/15/15 split; held-out CIC-IDS2018"
+Hardware,Kaggle,NVIDIA Tesla T4 (training); 4 CPU threads (throughput)

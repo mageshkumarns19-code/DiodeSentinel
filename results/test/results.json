@@ -1,0 +1,503 @@
+{
+  "labels": [
+    "benign",
+    "ddos",
+    "c2_beacon",
+    "dga_tunnel",
+    "recon"
+  ],
+  "env": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.4.1",
+    "torch": "2.11.0+cpu",
+    "pyarrow": "23.0.1",
+    "cuda": false,
+    "gpu": null
+  },
+  "prep_config": {
+    "HELDOUT_MAX_ROWS": 6000000,
+    "HELDOUT_BLOCK_S": 300,
+    "FLOW_FEATURE_SET": "auto",
+    "EXT": false,
+    "EXCLUDE_FEATS": [
+      "x_init_win_fwd",
+      "x_init_win_bwd"
+    ],
+    "SPLIT_MODE": "temporal_per_class",
+    "EMBARGO_S": 60.0,
+    "WINDOW_S": 10.0,
+    "SPLT_TOLERANCE_S": 120.0,
+    "CIC2018_BENIGN_KEEP": 1.0,
+    "SEED": 42,
+    "AUG_P_RANGE": [
+      0.01,
+      0.2
+    ],
+    "POLICY": {
+      "keep_attempted_as_benign": false,
+      "infiltration_as_exfil": false,
+      "ctu_ddos_scenarios": [
+        4,
+        10,
+        11
+      ],
+      "ctu_keep_to_botnet": false
+    },
+    "SMOKE_TEST": false
+  },
+  "test": {
+    "per_seed": [
+      {
+        "macro_f1": 0.9924599933921044,
+        "weighted_f1": 0.9946593924576708,
+        "false_alarm_rate": 0.0015701831880386046,
+        "attack_detection_rate": 0.9863054880894929,
+        "n": 426366,
+        "per_class": {
+          "benign": {
+            "precision": 0.9942534650178438,
+            "recall": 0.9984298168119614,
+            "f1": 0.996337264425556,
+            "support": 299965
+          },
+          "ddos": {
+            "precision": 0.9984327712926935,
+            "recall": 0.9607634103850854,
+            "f1": 0.9792359574383506,
+            "support": 38459
+          },
+          "c2_beacon": {
+            "precision": 0.9916587876877824,
+            "recall": 0.997358578281174,
+            "f1": 0.9945005162350661,
+            "support": 47323
+          },
+          "dga_tunnel": {
+            "precision": 0.9934580987081815,
+            "recall": 0.9941166721909181,
+            "f1": 0.9937872763419483,
+            "support": 12068
+          },
+          "recon": {
+            "precision": 1.0,
+            "recall": 0.9968827711813947,
+            "f1": 0.9984389525196008,
+            "support": 28551
+          }
+        },
+        "confusion": [
+          [
+            299494,
+            1,
+            391,
+            79,
+            0
+          ],
+          [
+            1503,
+            36950,
+            6,
+            0,
+            0
+          ],
+          [
+            122,
+            3,
+            47198,
+            0,
+            0
+          ],
+          [
+            71,
+            0,
+            0,
+            11997,
+            0
+          ],
+          [
+            35,
+            54,
+            0,
+            0,
+            28462
+          ]
+        ],
+        "ece": 0.003959727431954266
+      },
+      {
+        "macro_f1": 0.9919477453685381,
+        "weighted_f1": 0.9942636817964814,
+        "false_alarm_rate": 0.0015368459653626256,
+        "attack_detection_rate": 0.9849289167016084,
+        "n": 426366,
+        "per_class": {
+          "benign": {
+            "precision": 0.9936796844155285,
+            "recall": 0.9984631540346374,
+            "f1": 0.9960656762680129,
+            "support": 299965
+          },
+          "ddos": {
+            "precision": 0.9984243840156475,
+            "recall": 0.9556410723107726,
+            "f1": 0.9765643682742128,
+            "support": 38459
+          },
+          "c2_beacon": {
+            "precision": 0.9919515834156387,
+            "recall": 0.9974853665236777,
+            "f1": 0.9947107786323885,
+            "support": 47323
+          },
+          "dga_tunnel": {
+            "precision": 0.9930492345883326,
+            "recall": 0.9944481272787538,
+            "f1": 0.9937481886308119,
+            "support": 12068
+          },
+          "recon": {
+            "precision": 1.0,
+            "recall": 0.9973030716962629,
+            "f1": 0.9986497150372644,
+            "support": 28551
+          }
+        },
+        "confusion": [
+          [
+            299504,
+            1,
+            376,
+            84,
+            0
+          ],
+          [
+            1699,
+            36753,
+            7,
+            0,
+            0
+          ],
+          [
+            116,
+            3,
+            47204,
+            0,
+            0
+          ],
+          [
+            67,
+            0,
+            0,
+            12001,
+            0
+          ],
+          [
+            23,
+            54,
+            0,
+            0,
+            28474
+          ]
+        ],
+        "ece": 0.004600316029140365
+      },
+      {
+        "macro_f1": 0.9913420942470941,
+        "weighted_f1": 0.9940482853388034,
+        "false_alarm_rate": 0.0017101995232777158,
+        "attack_detection_rate": 0.9845887295195449,
+        "n": 426366,
+        "per_class": {
+          "benign": {
+            "precision": 0.9935368281353683,
+            "recall": 0.9982898004767223,
+            "f1": 0.9959076434444971,
+            "support": 299965
+          },
+          "ddos": {
+            "precision": 0.9984241271566363,
+            "recall": 0.9554850620140929,
+            "f1": 0.9764827806122449,
+            "support": 38459
+          },
+          "c2_beacon": {
+            "precision": 0.9922601270348715,
+            "recall": 0.9969359508061619,
+            "f1": 0.9945925434019542,
+            "support": 47323
+          },
+          "dga_tunnel": {
+            "precision": 0.9878219369702954,
+            "recall": 0.9947795823665894,
+            "f1": 0.9912885512571735,
+            "support": 12068
+          },
+          "recon": {
+            "precision": 1.0,
+            "recall": 0.9968827711813947,
+            "f1": 0.9984389525196008,
+            "support": 28551
+          }
+        },
+        "confusion": [
+          [
+            299452,
+            1,
+            364,
+            148,
+            0
+          ],
+          [
+            1708,
+            36747,
+            4,
+            0,
+            0
+          ],
+          [
+            142,
+            3,
+            47178,
+            0,
+            0
+          ],
+          [
+            63,
+            0,
+            0,
+            12005,
+            0
+          ],
+          [
+            35,
+            54,
+            0,
+            0,
+            28462
+          ]
+        ],
+        "ece": 0.0042325152193893574
+      }
+    ],
+    "summary": {
+      "macro_f1": "0.9919 \u00b1 0.0005",
+      "weighted_f1": "0.9943 \u00b1 0.0003",
+      "false_alarm_rate": "0.0016 \u00b1 0.0001",
+      "attack_detection_rate": "0.9853 \u00b1 0.0007",
+      "ece": "0.0043 \u00b1 0.0003"
+    }
+  },
+  "test_by_view": {
+    "flow": 0.9921450990410888,
+    "dns": 0.9944266952066955
+  },
+  "test_baselines": {
+    "macro_f1": {
+      "Random Forest": 0.9982,
+      "XGBoost": 0.9981,
+      "MLP": 0.9967,
+      "LightGBM branch only": 0.9921,
+      "Hybrid (fusion)": 0.9921
+    },
+    "false_alarm_rate": {
+      "Random Forest": 0.0007,
+      "XGBoost": 0.0014,
+      "MLP": 0.0027,
+      "LightGBM branch only": 0.0014,
+      "Hybrid (fusion)": 0.0014
+    },
+    "attack_detection_rate": {
+      "Random Forest": 0.9968,
+      "XGBoost": 0.9985,
+      "MLP": 0.9978,
+      "LightGBM branch only": 0.9855,
+      "Hybrid (fusion)": 0.9855
+    },
+    "F1 benign": {
+      "Random Forest": 0.999,
+      "XGBoost": 0.999,
+      "MLP": 0.9982,
+      "LightGBM branch only": 0.9964,
+      "Hybrid (fusion)": 0.9964
+    },
+    "F1 ddos": {
+      "Random Forest": 0.9997,
+      "XGBoost": 0.9992,
+      "MLP": 0.9995,
+      "LightGBM branch only": 0.9793,
+      "Hybrid (fusion)": 0.9792
+    },
+    "F1 c2_beacon": {
+      "Random Forest": 0.9946,
+      "XGBoost": 0.9947,
+      "MLP": 0.9897,
+      "LightGBM branch only": 0.9944,
+      "Hybrid (fusion)": 0.9945
+    },
+    "F1 recon": {
+      "Random Forest": 0.9994,
+      "XGBoost": 0.9994,
+      "MLP": 0.9994,
+      "LightGBM branch only": 0.9984,
+      "Hybrid (fusion)": 0.9984
+    }
+  },
+  "heldout_cic2018": {
+    "macro_f1": {
+      "Random Forest": 0.6707,
+      "XGBoost": 0.9279,
+      "MLP": 0.6381,
+      "LightGBM branch only": 0.8553,
+      "Hybrid (fusion)": 0.8627
+    },
+    "false_alarm_rate": {
+      "Random Forest": 0.0001,
+      "XGBoost": 0.0009,
+      "MLP": 0.0713,
+      "LightGBM branch only": 0.003,
+      "Hybrid (fusion)": 0.0026
+    },
+    "attack_detection_rate": {
+      "Random Forest": 0.6217,
+      "XGBoost": 0.9813,
+      "MLP": 0.9618,
+      "LightGBM branch only": 0.9589,
+      "Hybrid (fusion)": 0.9584
+    },
+    "F1 benign": {
+      "Random Forest": 0.9879,
+      "XGBoost": 0.9989,
+      "MLP": 0.9618,
+      "LightGBM branch only": 0.9972,
+      "Hybrid (fusion)": 0.9973
+    },
+    "F1 ddos": {
+      "Random Forest": 0.7805,
+      "XGBoost": 0.9905,
+      "MLP": 0.9705,
+      "LightGBM branch only": 0.9784,
+      "Hybrid (fusion)": 0.9782
+    },
+    "F1 c2_beacon": {
+      "Random Forest": 0.0026,
+      "XGBoost": 0.9764,
+      "MLP": 0.065,
+      "LightGBM branch only": 0.9922,
+      "Hybrid (fusion)": 0.9942
+    },
+    "F1 recon": {
+      "Random Forest": 0.9117,
+      "XGBoost": 0.746,
+      "MLP": 0.555,
+      "LightGBM branch only": 0.4536,
+      "Hybrid (fusion)": 0.4811
+    }
+  },
+  "heldout_cic2018_per_seed": {
+    "seed42": 0.8627184226307,
+    "seed43": 0.8536355661168112,
+    "seed44": 0.8654727833548432
+  },
+  "ablations": {
+    "macro_f1": {
+      "full hybrid": 0.9925,
+      "without flow view": 0.3667,
+      "without seq view": 0.9925,
+      "without dns view": 0.7898,
+      "flow view only (rows that have it)": 0.9921,
+      "dns view only (rows that have it)": 0.9944,
+      "no loss augmentation (clean test)": 0.995,
+      "no window features (inference)": 0.9654
+    },
+    "false_alarm_rate": {
+      "full hybrid": 0.0016,
+      "without flow view": 0.0003,
+      "without seq view": 0.0016,
+      "without dns view": 0.0013,
+      "flow view only (rows that have it)": 0.0014,
+      "dns view only (rows that have it)": 0.0052,
+      "no loss augmentation (clean test)": 0.0014,
+      "no window features (inference)": 0.0347
+    },
+    "attack_detection_rate": {
+      "full hybrid": 0.9863,
+      "without flow view": 0.0949,
+      "without seq view": 0.9863,
+      "without dns view": 0.8914,
+      "flow view only (rows that have it)": 0.9855,
+      "dns view only (rows that have it)": 0.9941,
+      "no loss augmentation (clean test)": 0.9918,
+      "no window features (inference)": 0.9736
+    },
+    "F1 benign": {
+      "full hybrid": 0.9963,
+      "without flow view": 0.8397,
+      "without seq view": 0.9963,
+      "without dns view": 0.977,
+      "flow view only (rows that have it)": 0.9964,
+      "dns view only (rows that have it)": 0.9951,
+      "no loss augmentation (clean test)": 0.9976,
+      "no window features (inference)": 0.9768
+    },
+    "F1 ddos": {
+      "full hybrid": 0.9792,
+      "without flow view": 0.0,
+      "without seq view": 0.9792,
+      "without dns view": 0.9792,
+      "flow view only (rows that have it)": 0.9792,
+      "dns view only (rows that have it)": NaN,
+      "no loss augmentation (clean test)": 0.9894,
+      "no window features (inference)": 0.9672
+    },
+    "F1 c2_beacon": {
+      "full hybrid": 0.9945,
+      "without flow view": 0.0,
+      "without seq view": 0.9945,
+      "without dns view": 0.9945,
+      "flow view only (rows that have it)": 0.9945,
+      "dns view only (rows that have it)": NaN,
+      "no loss augmentation (clean test)": 0.9949,
+      "no window features (inference)": 0.894
+    },
+    "F1 dga_tunnel": {
+      "full hybrid": 0.9938,
+      "without flow view": 0.9938,
+      "without seq view": 0.9938,
+      "without dns view": 0.0,
+      "flow view only (rows that have it)": NaN,
+      "dns view only (rows that have it)": 0.9938,
+      "no loss augmentation (clean test)": 0.9939,
+      "no window features (inference)": 0.9938
+    },
+    "F1 recon": {
+      "full hybrid": 0.9984,
+      "without flow view": 0.0,
+      "without seq view": 0.9984,
+      "without dns view": 0.9984,
+      "flow view only (rows that have it)": 0.9984,
+      "dns view only (rows that have it)": NaN,
+      "no loss augmentation (clean test)": 0.9994,
+      "no window features (inference)": 0.9953
+    }
+  },
+  "throughput": {
+    "device": "cpu",
+    "replay": "10 s event-time windows",
+    "threads": 4,
+    "flows": 399093,
+    "windows": 8758,
+    "sustained_flows_per_s": 861.8733832645484,
+    "model_only_flows_per_s": 130091.1516957574,
+    "mean_flows_per_window": 45.56896551724138,
+    "window_latency_ms_p50": 50.29530199999499,
+    "window_latency_ms_p95": 65.32768804986516,
+    "window_latency_ms_p99": 77.87249366021123,
+    "single_event_latency_ms": 2.6647958850003306,
+    "alert_latency_bound_s": "10.0 s window + processing latency"
+  }
+}

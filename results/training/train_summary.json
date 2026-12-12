@@ -1,0 +1,66 @@
+{
+  "baselines_validA_macro_f1": {
+    "RandomForest": 0.9702977759227305,
+    "XGBoost": 0.9707168523315302,
+    "MLP": 0.9773480218139964
+  },
+  "tuned": {
+    "lgbm": {
+      "num_leaves": 127,
+      "learning_rate": 0.1
+    },
+    "seq": {
+      "d_model": 64,
+      "n_heads": 4,
+      "n_layers": 2,
+      "ff": 128,
+      "dropout": 0.1
+    },
+    "cnn": {
+      "emb": 32,
+      "filters": 64,
+      "dropout": 0.4
+    },
+    "fusion": {
+      "hidden": 64,
+      "dropout": 0.2
+    },
+    "scores": {
+      "lgbm_nl31_lr0.05": 0.9671476550701236,
+      "lgbm_nl31_lr0.1": 0.9678149846270598,
+      "lgbm_nl127_lr0.05": 0.9673899854219968,
+      "lgbm_nl127_lr0.1": 0.9692436086798892,
+      "cnn_dr0.2_f64": 0.9938340780588142,
+      "cnn_dr0.2_f128": 0.9941314316171304,
+      "cnn_dr0.4_f64": 0.9947984835325001,
+      "cnn_dr0.4_f128": 0.9944274272905893
+    }
+  },
+  "labels": [
+    "benign",
+    "ddos",
+    "c2_beacon",
+    "dga_tunnel",
+    "recon"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "has_seq": false,
+  "has_dns": true,
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.4.1",
+    "torch": "2.11.0+cu130",
+    "pyarrow": "23.0.1",
+    "cuda": true,
+    "gpu": "Tesla T4"
+  }
+}
