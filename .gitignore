@@ -1,0 +1,17 @@
+# Large or derived files: keep them out of the repository
+*.parquet
+*.pt
+*.pth
+*.npz
+*.pkl
+*.zip
+data/
+kaggle_outputs/
+models/
+diodesentinel_model/
+paper_out/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+kaggle.json
